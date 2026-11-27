@@ -1,16 +1,7 @@
 import { FaFacebookF, FaYoutube, FaInstagram } from "react-icons/fa";
 import Logo from "../components/Logo"; 
-import { images } from "../images"; 
 
 export default function About() {
-  const teamLeader = { 
-    name: "Team Leader", 
-    role: "Team Leader", 
-    id: "leader", 
-    img: images.leader, 
-    linkedinUrl: "#" 
-  };
-
   return (
     <div>
       {/* Hero Section */}
@@ -45,33 +36,6 @@ export default function About() {
               <p className="text-slate-700">{item.desc}</p>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* Team Section - Updated Layout */}
-      <section className="bg-slate-50 py-20">
-        <div className="container-x text-center">
-          {/* تم استبدال SectionTitle هنا */}
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold">Meet Our Team Leader</h2>
-          </div>
-          <div className="flex justify-center mt-8">
-            <a href={teamLeader.linkedinUrl} target="_blank" rel="noopener noreferrer" className="block transform hover:scale-105 transition-transform">
-              <div className="card p-6 w-72 border-2 border-indigo-600 shadow-lg">
-                <img 
-                  src={teamLeader.img} 
-                  alt={teamLeader.name} 
-                  className="w-40 h-40 mx-auto rounded-full object-cover ring-4 ring-indigo-300" 
-                />
-                <h3 className="mt-5 font-bold text-xl text-indigo-700">
-                  {teamLeader.name}
-                </h3>
-                <p className="text-slate-600 font-semibold">
-                  {teamLeader.role}
-                </p>
-              </div>
-            </a>
-          </div>
         </div>
       </section>
 
